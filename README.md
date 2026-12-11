@@ -1,11 +1,11 @@
 **Zaimplementowane struktury**
 
-1.Lista jednokierunkowa - SinglyLinkedList
-2.Lista dwukierunkowa - DoublyLinkedList 
-3.Lista cykliczna jednokierunkowa - CircularSinglyLinkedList
-4.Lista cykliczna dwukierunkowa - CircularDoublyLinkedList
-5.Kolejka FIFO - QueueFIFO
-6.Stos LIFO - StackLIFO
+1. Lista jednokierunkowa - SinglyLinkedList
+2. Lista dwukierunkowa - DoublyLinkedList 
+3. Lista cykliczna jednokierunkowa - CircularSinglyLinkedList
+4. Lista cykliczna dwukierunkowa - CircularDoublyLinkedList
+5. Kolejka FIFO - QueueFIFO
+6. Stos LIFO - StackLIFO
 
 **Wymagania i uruchomienie**
 Dowolny program obsługujący uruchamianie plików Python np. PyCharm, VS Code itp.
