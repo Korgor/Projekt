@@ -8,9 +8,9 @@
 6. Stos LIFO - StackLIFO
 
 **Wymagania i uruchomienie**
-Dowolny program obsługujący uruchamianie plików Python np. PyCharm, VS Code itp.
-Plik main.py odpala GUI
-Wersja Python 3
+- Dowolny program obsługujący uruchamianie plików Python np. PyCharm, VS Code itp.
+- Plik main.py odpala GUI
+- Wersja Python 3
 
 **Opis Testów**
 Testy można zobaczyć w pliku Projekt.py na końcu
