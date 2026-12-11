@@ -14,14 +14,14 @@ Wersja Python 3
 
 **Opis Testów**
 Testy można zobaczyć w pliku Projekt.py na końcu
-1.Lista i duplikaty
+1. Lista i duplikaty
 Najpierw sprawdzane jest usuwanie z pustej listy zwraca none.
 Usuwamy z listy 4 w której są dwie 4 usunieta zostaje tylko pierwsza
-2.Cykl
+2. Cykl
 Do listy cyklicznej dodane sa elementy szukamy wartosci 99 która nie istnieje
 zwraca none pozniej wypisywana jest lista normalnie i odwrotnie test sprawdza czy
 przechodzenie po cyklu konczy sie poprawnie i nie wpada w nieskonczona petle
-3.Kolejka FIFO i stos LIFO
+3. Kolejka FIFO i stos LIFO
 Do kolejki i stosu dodane sa te same elementy [4,9,2] a nastepnie wykonywane sa 4 operacje pobrania
 FIFO zwraca 4,9,2,None  natomiast LIFO zwraca 2,9,4,None
 
